@@ -1,0 +1,28 @@
+{% extends 'plantas/base.html' %}
+
+{% block titulo %}{{ planta.nome }}{% endblock %}
+
+{% block conteudo %}
+<a href="{% url 'home' %}">← Voltar para a lista</a>
+<div class="detalhe">
+  <h2>{{ planta.nome }}</h2>
+  <p>{{ planta.get_categoria_display }} · regar a cada {{ planta.rega_dias }} dia{{ planta.rega_dias|pluralize }}</p>
+  <p>💧 {{ planta.regas }} rega{{ planta.regas|pluralize }}</p>
+
+  <button id="botao-como-cuidar" class="botao">Mostrar como cuidar</button>
+  <p id="como-cuidar" class="escondido">
+    {{ planta.descricao|default:'Esta planta ainda não tem instruções de cuidado.' }}
+  </p>
+
+  <form method="post" action="{% url 'regar' planta.id %}">
+    {% csrf_token %}
+    <button type="submit" class="botao">💧 Regar esta planta</button>
+  </form>
+
+  <div class="treino">
+    <h3>🚿 Treino de regador</h3>
+    <button id="alvo" class="botao alvo">Pingue uma gota!</button>
+    <p>Gotas: <strong id="placar">0</strong></p>
+  </div>
+</div>
+{% endblock %}

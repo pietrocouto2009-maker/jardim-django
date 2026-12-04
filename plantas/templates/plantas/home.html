@@ -1,0 +1,15 @@
+{% extends 'plantas/base.html' %}
+
+{% block conteudo %}
+<h2>Nossas plantas</h2>
+<p class="visitas">
+  Você já visitou o jardim {{ visitas }} vez{{ visitas|pluralize:'es' }}! 🪴
+</p>
+<div class="grade">
+  {% for planta in plantas %}
+    {% include 'plantas/_card.html' with planta=planta %}
+  {% empty %}
+    <p>Nenhuma planta por aqui ainda. <a href="{% url 'cadastrar' %}">Cadastre a primeira!</a></p>
+  {% endfor %}
+</div>
+{% endblock %}

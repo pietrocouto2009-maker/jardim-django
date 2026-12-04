@@ -1,0 +1,128 @@
+:root {
+  --fundo: #0f2a1d;
+  --painel: #173d2a;
+  --verde: #7bed9f;
+  --terra: #c98b5a;
+  --amarelo: #ffd54a;
+  --texto: #f1fff5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+.topo {
+  background: var(--painel);
+  border-bottom: 4px solid var(--verde);
+  padding: 16px 24px;
+}
+.topo h1 { margin: 0; color: var(--verde); }
+
+.menu {
+  background: var(--verde);
+  padding: 10px 24px;
+  display: flex;
+  gap: 20px;
+}
+.menu a {
+  color: var(--fundo);
+  font-weight: bold;
+  text-decoration: none;
+}
+.menu a:hover { text-decoration: underline; }
+
+.conteudo {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+.conteudo a { color: var(--verde); }
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--painel);
+  border: 2px solid var(--terra);
+  border-radius: 16px;
+  padding: 16px;
+}
+.card h3 { margin-top: 0; }
+.card h3 a { color: var(--amarelo); text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+
+.selo {
+  background: var(--terra);
+  color: var(--fundo);
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.visitas {
+  background: var(--painel);
+  border: 2px solid var(--verde);
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+.detalhe {
+  background: var(--painel);
+  border: 2px solid var(--verde);
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 16px;
+}
+
+.escondido { display: none; }
+
+.botao {
+  background: var(--terra);
+  color: var(--fundo);
+  font-weight: bold;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.botao:hover { filter: brightness(1.15); }
+
+.treino {
+  margin-top: 24px;
+  padding: 16px;
+  border: 2px dashed var(--amarelo);
+  border-radius: 16px;
+}
+.alvo { background: var(--verde); }
+.alvo:active { transform: scale(0.95); }
+
+.formulario {
+  background: var(--painel);
+  border: 2px solid var(--verde);
+  padding: 24px;
+  border-radius: 16px;
+  max-width: 480px;
+}
+.campo { margin-bottom: 16px; }
+.campo label { display: block; font-weight: bold; margin-bottom: 4px; }
+.campo input, .campo textarea, .campo select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid var(--terra);
+  border-radius: 8px;
+  background: var(--fundo);
+  color: var(--texto);
+  font-size: 1rem;
+}
+.erro { color: var(--amarelo); margin: 4px 0 0; font-size: 0.9rem; }

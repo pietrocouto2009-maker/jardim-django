@@ -1,0 +1,10 @@
+<div class="card">
+  <h3><a href="{% url 'detalhe' planta.id %}">{{ planta.nome }}</a></h3>
+  <p>{{ planta.get_categoria_display }} · regar a cada {{ planta.rega_dias }} dia{{ planta.rega_dias|pluralize }}</p>
+  {% if planta.rega_dias <= 2 %}
+    <span class="selo">💦 Sedenta</span>
+  {% else %}
+    <span class="selo">🌵 Econômica</span>
+  {% endif %}
+  <p>💧 {{ planta.regas }} rega{{ planta.regas|pluralize }}</p>
+</div>

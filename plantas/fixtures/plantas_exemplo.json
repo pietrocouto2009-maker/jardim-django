@@ -1,0 +1,7 @@
+[
+  {"model": "plantas.planta", "pk": 1, "fields": {"nome": "Manjericão", "categoria": "erva", "rega_dias": 2, "descricao": "Gosta de sol da manhã. Mantenha a terra úmida, mas sem encharcar. Colha as folhas de cima para a planta ficar mais cheia.", "regas": 0}},
+  {"model": "plantas.planta", "pk": 2, "fields": {"nome": "Girassol", "categoria": "flor", "rega_dias": 3, "descricao": "Precisa de sol pleno o dia todo. Regue no pé, sem molhar as flores.", "regas": 0}},
+  {"model": "plantas.planta", "pk": 3, "fields": {"nome": "Cacto Bola", "categoria": "suculenta", "rega_dias": 15, "descricao": "Regue só quando a terra estiver totalmente seca. Em excesso, a água apodrece as raízes.", "regas": 0}},
+  {"model": "plantas.planta", "pk": 4, "fields": {"nome": "Alface Crespa", "categoria": "hortalica", "rega_dias": 1, "descricao": "Gosta de terra sempre úmida e sol a meia-sombra. Pode ser colhida em cerca de 60 dias.", "regas": 0}},
+  {"model": "plantas.planta", "pk": 5, "fields": {"nome": "Morangueiro", "categoria": "fruta", "rega_dias": 2, "descricao": "Regue na terra, nunca nos frutos. Prefere sol pela manhã e vaso com bom escoamento.", "regas": 0}}
+]
